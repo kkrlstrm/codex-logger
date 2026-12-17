@@ -287,7 +287,7 @@ AGPL-3.0-or-later. See [LICENSE](LICENSE).
 
 Part of a portfolio of **governed, AI-native GTM systems** — reference implementations and reusable patterns extracted from a private production stack. In that system this is the flight recorder for the OpenAI Codex CLI.
 
-**Full portfolio map → [github.com/kkrlstrm](https://github.com/kkrlstrm)**
+**Full portfolio map → [github.com/kkrlstrm](https://github.com/kkrlstrm)** · Built by [Kai Karlstrom](https://kaikarlstrom.com)
 
 Works with:
 - [codex-guard](https://github.com/kkrlstrm/codex-guard) — the control surface that acts on what this observes
